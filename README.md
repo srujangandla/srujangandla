@@ -15,6 +15,10 @@
   <a href="https://leetcode.com/u/srujangandla2504/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
+<p align="center">
+  <img src="https://profilepulse-rayd.onrender.com/badge/srujangandla?label=Unique%20Visitors">
+</p>
+
 ---
 
 ## About
