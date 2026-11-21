@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://profilepulse-rayd.onrender.com/badge/srujangandla?label=Unique%20Visitors">
+  <img src=https://profilepulse-rayd.onrender.com/badge/srujangandla?label_color=2ea043&color=2C81F5>
 </p>
 
 ---
