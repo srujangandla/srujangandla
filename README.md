@@ -151,6 +151,10 @@ A full-stack ride-booking platform enabling real-time communication between ride
   <img src="https://streak-stats.demolab.com?user=srujangandla&theme=tokyonight&hide_border=true" />
 </p>
 
+<p align="center">
+  <img src="https://profilepulse-rayd.onrender.com/badge/srujangandla?label_color=2ea043&color=2C81F5" alt="Profile Badge"/>
+</p>
+
 ---
 
 <p align="center">
