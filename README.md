@@ -30,8 +30,6 @@ My interests span machine learning, deep learning, predictive analytics, and int
 I focus on understanding data, building reliable models, evaluating them rigorously, and turning research ideas into usable applications.
 
 - 🎓 **Education:** B.E. in Artificial Intelligence & Data Science — CBIT Hyderabad.
-- 💼 **Experience:** Data Science Intern at Thiranex EduTech LLP (July–August 2026).
-- 🔬 **Currently building:** Real-Time Human Activity Recognition & Anomaly Detection.
 - 🎯 **Career interests:** AI Engineering, Machine Learning Engineering, and Data Science.
 
 ---
